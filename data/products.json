@@ -1,0 +1,406 @@
+[
+  {
+    "id": 1,
+    "slug": "aarya-vanilla-sandalwood",
+    "name": "Aarya — Vanilla & Mysore Sandalwood",
+    "subtitle": "Creamy, grounding home fragrance",
+    "category": "scented",
+    "isBestseller": true,
+    "isCustomizable": true,
+    "priceInr": 1650,
+    "compareAtInr": 1850,
+    "description": "Hand-poured into speckled matte stoneware, Aarya softens an entire room without overwhelming it. Smooth Madagascar vanilla settles gently into warm Mysore sandalwood for quiet evenings and slow mornings.",
+    "scentOrFlavorProfile": "Warm, creamy, softly woody",
+    "moodTags": ["Calm & Grounded", "Cozy Evenings", "Comforting"],
+    "variants": [
+      {
+        "label": "Classic Stoneware (220g)",
+        "weight": "220g · ~45 hr burn",
+        "priceInr": 1650,
+        "stock": 18
+      },
+      {
+        "label": "Atelier Grand (400g)",
+        "weight": "400g · ~80 hr burn",
+        "priceInr": 2650,
+        "stock": 9
+      }
+    ],
+    "details": {
+      "kind": "scented",
+      "fragranceFamily": "Warm Woods & Creamy Vanilla",
+      "topNotes": ["Warm Milk Steam", "Bergamot Peel"],
+      "heartNotes": ["Madagascar Vanilla Pod", "White Cashmere"],
+      "baseNotes": ["Mysore Sandalwood", "Soft Amber"],
+      "burnTime": "45–50 hours (220g)",
+      "waxBlend": "100% Natural Soy & Beeswax Blend, Cotton Braided Wick",
+      "vesselMaterial": "Reusable matte cream stoneware ceramic",
+      "safetyNotice": "Decorative home fragrance product. Never intended for consumption. Keep away from drafts and trim wick to 5mm before lighting."
+    },
+    "images": [
+      "/src/assets/images/hero_shre_atelier_1795845613377.jpg",
+      "/src/assets/images/collection_scented_candles_1795845613672.jpg"
+    ],
+    "stock": 27,
+    "active": true
+  },
+  {
+    "id": 2,
+    "slug": "prakash-cedar-cardamom",
+    "name": "Prakash — Spiced Cedar & Green Cardamom",
+    "subtitle": "Aromatic warmth for living spaces",
+    "category": "scented",
+    "isBestseller": true,
+    "isCustomizable": true,
+    "priceInr": 1850,
+    "compareAtInr": null,
+    "description": "Inspired by golden afternoon light across limestone courtyards. Crushed Idukki green cardamom opens brightly over dry cedar shavings and earthy vetiver—ideal when you want a space to feel welcoming and composed.",
+    "scentOrFlavorProfile": "Spiced, dry wood, clean herbal warmth",
+    "moodTags": ["Festive Hosting", "Warm & Cozy", "Focused Studio"],
+    "variants": [
+      {
+        "label": "Matte Ceramic (240g)",
+        "weight": "240g · ~48 hr burn",
+        "priceInr": 1850,
+        "stock": 14
+      },
+      {
+        "label": "Double-Wick Ceramic (420g)",
+        "weight": "420g · ~85 hr burn",
+        "priceInr": 2950,
+        "stock": 6
+      }
+    ],
+    "details": {
+      "kind": "scented",
+      "fragranceFamily": "Spiced Woods",
+      "topNotes": ["Crushed Green Cardamom", "Black Peppercorn"],
+      "heartNotes": ["Atlas Cedarwood", "Nutmeg Bark"],
+      "baseNotes": ["Smoked Vetiver", "Labdanum Resin"],
+      "burnTime": "48–52 hours (240g)",
+      "waxBlend": "Hand-poured Coconut-Soy & Beeswax Blend",
+      "vesselMaterial": "Debossed matte travertine-tone ceramic",
+      "safetyNotice": "Decorative home fragrance product. Not edible. Place on a heat-resistant surface and burn for no more than 4 hours at a time."
+    },
+    "images": [
+      "/src/assets/images/collection_scented_candles_1795845613672.jpg",
+      "/src/assets/images/hero_shre_atelier_1795845613377.jpg"
+    ],
+    "stock": 20,
+    "active": true
+  },
+  {
+    "id": 3,
+    "slug": "nomad-sandalwood-sage",
+    "name": "Nomad — Sandalwood & Wild Sage",
+    "subtitle": "Breathable botanical sanctuary",
+    "category": "scented",
+    "isBestseller": false,
+    "isCustomizable": false,
+    "priceInr": 1450,
+    "compareAtInr": null,
+    "description": "Poured in translucent amber apothecary glass that casts a honeyed glow at dusk. Crisp eucalyptus and garden sage clear mental clutter before resting into chamomile and smooth sandalwood.",
+    "scentOrFlavorProfile": "Fresh, herbal, softly meditative",
+    "moodTags": ["Calm & Grounded", "Fresh & Uplifting", "Reading Hour"],
+    "variants": [
+      {
+        "label": "Amber Apothecary (228g)",
+        "weight": "228g · ~45 hr burn",
+        "priceInr": 1450,
+        "stock": 22
+      },
+      {
+        "label": "Travel Tin (110g)",
+        "weight": "110g · ~22 hr burn",
+        "priceInr": 890,
+        "stock": 15
+      }
+    ],
+    "details": {
+      "kind": "scented",
+      "fragranceFamily": "Herbal & Aromatic Woods",
+      "topNotes": ["Eucalyptus Leaf", "Wild Garden Sage"],
+      "heartNotes": ["Roman Chamomile", "White Tea"],
+      "baseNotes": ["Smooth Sandalwood", "Cedar Moss"],
+      "burnTime": "45 hours (228g)",
+      "waxBlend": "Phthalate-free Soy & Botanical Oil Blend",
+      "vesselMaterial": "Reusable amber apothecary glass",
+      "safetyNotice": "Decorative scented candle for home ambience only. Do not ingest."
+    },
+    "images": [
+      "/src/assets/images/product_amber_apothecary_1795845614957.jpg",
+      "/src/assets/images/hero_shre_atelier_1795845613377.jpg"
+    ],
+    "stock": 37,
+    "active": true
+  },
+  {
+    "id": 4,
+    "slug": "soma-beeswax-amber",
+    "name": "Soma — Raw Beeswax & Golden Amber",
+    "subtitle": "Subtle, honeyed skin-like warmth",
+    "category": "scented",
+    "isBestseller": false,
+    "isCustomizable": true,
+    "priceInr": 1550,
+    "compareAtInr": null,
+    "description": "Created for people who usually find scented candles too strong. Soma pairs golden wildflower beeswax with a whisper of tonka bean and resinous amber—gentle enough for the dining table or bedside.",
+    "scentOrFlavorProfile": "Delicate, honeyed, softly resinous",
+    "moodTags": ["Calm & Grounded", "Sensitive Nose", "Bedside Ritual"],
+    "variants": [
+      {
+        "label": "Speckled Vessel (200g)",
+        "weight": "200g · ~40 hr burn",
+        "priceInr": 1550,
+        "stock": 12
+      }
+    ],
+    "details": {
+      "kind": "scented",
+      "fragranceFamily": "Soft Amber & Natural Wax",
+      "topNotes": ["Wildflower Honey"],
+      "heartNotes": ["Pure Beeswax", "Almond Blossom"],
+      "baseNotes": ["Golden Amber", "Tonka Bean"],
+      "burnTime": "40 hours (200g)",
+      "waxBlend": "High-beeswax Botanical Soy Blend",
+      "vesselMaterial": "Hand-finished stoneware",
+      "safetyNotice": "Home ambience candle only. Not meant to be eaten."
+    },
+    "images": [
+      "/src/assets/images/hero_shre_atelier_1795845613377.jpg",
+      "/src/assets/images/product_amber_apothecary_1795845614957.jpg"
+    ],
+    "stock": 12,
+    "active": true
+  },
+  {
+    "id": 5,
+    "slug": "noir-velours-edible",
+    "name": "Noir Velours — Dark Couverture & Vanilla Bean",
+    "subtitle": "Edible dessert candle · Crafted to be savoured",
+    "category": "edible",
+    "isBestseller": true,
+    "isCustomizable": true,
+    "priceInr": 1290,
+    "compareAtInr": 1450,
+    "description": "An edible culinary centerpiece designed for intimate dinners and celebratory tables. Sculpted from 70% dark Belgian couverture chocolate around a cultured Madagascar vanilla bean butter core with an edible almond wick. Light it for 6–8 minutes, extinguish, and dip warm sourdough or strawberries into the melted ganache.",
+    "scentOrFlavorProfile": "Rich dark cocoa, sweet vanilla bean butter",
+    "moodTags": ["Romantic & Indulgent", "Dinner Party", "Gourmet Gift"],
+    "variants": [
+      {
+        "label": "Single Dessert Candle (160g)",
+        "weight": "160g · Serves 2–3",
+        "priceInr": 1290,
+        "stock": 16
+      },
+      {
+        "label": "Hosting Size (280g)",
+        "weight": "280g · Serves 4–6",
+        "priceInr": 1990,
+        "stock": 8
+      }
+    ],
+    "details": {
+      "kind": "edible",
+      "flavorProfile": "70% Dark Couverture Chocolate & Cultured Vanilla Bean Butter",
+      "ingredients": [
+        "70% Single-Origin Dark Couverture Chocolate",
+        "Grass-Fed Cultured Dairy Butter",
+        "Madagascar Bourbon Vanilla Bean Caviar",
+        "Organic Cocoa Butter",
+        "Blanched California Almond Sliver (Edible Wick)"
+      ],
+      "allergens": ["Contains Dairy and Tree Nuts (Almond wick). Processed in a nut-handling kitchen."],
+      "shelfLife": "14 days refrigerated; consume within 48 hours once lit.",
+      "servingGuide": "Place on a ceramic plate. Light the almond wick for 6–8 minutes until a warm pool forms, blow out gently, and serve immediately with toasted brioche, sourdough, or fresh berries.",
+      "wickType": "100% Food-Safe Roasted Almond Sliver Wick (zero wax, zero cotton)",
+      "dietaryNotes": "Vegetarian · Eggless · Zero paraffin or artificial fragrance oils"
+    },
+    "images": [
+      "/src/assets/images/collection_edible_candles_1795845613555.jpg",
+      "/src/assets/images/product_pistachio_edible_1795845615079.jpg"
+    ],
+    "stock": 24,
+    "active": true
+  },
+  {
+    "id": 6,
+    "slug": "zaffran-pistachio-edible",
+    "name": "Zaffran — Roasted Pistachio, Saffron & Rose",
+    "subtitle": "Edible festive butter candle · Mithai inspired",
+    "category": "edible",
+    "isBestseller": true,
+    "isCustomizable": true,
+    "priceInr": 1390,
+    "compareAtInr": null,
+    "description": "A tribute to Indian celebratory desserts reimagined as a warm, dippable table candle. Cultured sweet butter is slowly infused with Pampore saffron strands, roasted Iranian pistachios, and edible Kannauj rose petals.",
+    "scentOrFlavorProfile": "Nutty pistachio, floral saffron, silky sweet butter",
+    "moodTags": ["Festive Hosting", "Romantic & Indulgent", "Celebration"],
+    "variants": [
+      {
+        "label": "Artisanal Dish Set (175g)",
+        "weight": "175g · Serves 2–3",
+        "priceInr": 1390,
+        "stock": 14
+      },
+      {
+        "label": "Feast Edition (300g)",
+        "weight": "300g · Serves 5–6",
+        "priceInr": 2150,
+        "stock": 7
+      }
+    ],
+    "details": {
+      "kind": "edible",
+      "flavorProfile": "Roasted Pistachio, Kashmiri Saffron & Rosewater Butter",
+      "ingredients": [
+        "Cultured Unsalted Table Butter",
+        "Roasted Iranian Pistachios",
+        "Pampore Saffron Threads",
+        "Culinary Rosewater & Dried Damascus Rose Petals",
+        "Raw Cane Sugar & Organic Cocoa Butter",
+        "Food-Safe Roasted Almond Wick"
+      ],
+      "allergens": ["Contains Dairy and Tree Nuts (Pistachio, Almond)."],
+      "shelfLife": "12 days chilled at 4°C; bring to room temperature 15 mins before lighting.",
+      "servingGuide": "Light the almond wick for 5–7 minutes. Extinguish the flame and enjoy warm with flaky croissants, brioche, cardamom rusks, or warm naan.",
+      "wickType": "100% Food-Safe Almond Sliver Wick",
+      "dietaryNotes": "Vegetarian · Eggless · Made fresh to order in small culinary batches"
+    },
+    "images": [
+      "/src/assets/images/product_pistachio_edible_1795845615079.jpg",
+      "/src/assets/images/collection_edible_candles_1795845613555.jpg"
+    ],
+    "stock": 21,
+    "active": true
+  },
+  {
+    "id": 7,
+    "slug": "garam-chai-caramel-edible",
+    "name": "Garam Chai — Spiced Caramel & Hazelnut",
+    "subtitle": "Edible dessert candle · Warm & nostalgic",
+    "category": "edible",
+    "isBestseller": false,
+    "isCustomizable": false,
+    "priceInr": 1190,
+    "compareAtInr": null,
+    "description": "Silky browned butter steeped with Assam tea spices, cinnamon, and caramelized hazelnut praline. Designed for cozy winter evenings and tea-time gatherings where dessert doubles as table theatre.",
+    "scentOrFlavorProfile": "Caramelized, gently spiced, roasted hazelnut",
+    "moodTags": ["Cozy Evenings", "Tea Time", "Warm & Cozy"],
+    "variants": [
+      {
+        "label": "Single Dessert Candle (160g)",
+        "weight": "160g · Serves 2–3",
+        "priceInr": 1190,
+        "stock": 11
+      }
+    ],
+    "details": {
+      "kind": "edible",
+      "flavorProfile": "Salted Brown-Butter Caramel, Chai Spice & Hazelnut Praline",
+      "ingredients": [
+        "Browned Cultured Butter",
+        "Roasted Piedmont Hazelnut Praline",
+        "Ceylon Cinnamon, Ginger & Green Cardamom Infusion",
+        "Muscovado Caramel & White Couverture",
+        "Roasted Almond Wick"
+      ],
+      "allergens": ["Contains Dairy and Tree Nuts (Hazelnut, Almond)."],
+      "shelfLife": "14 days refrigerated.",
+      "servingGuide": "Light for 6 minutes until fragrant and molten; blow out wick and serve with sliced apples, waffles, or toasted milk bread.",
+      "wickType": "Edible Roasted Almond Wick",
+      "dietaryNotes": "Vegetarian · Eggless · Zero synthetic wax"
+    },
+    "images": [
+      "/src/assets/images/collection_edible_candles_1795845613555.jpg"
+    ],
+    "stock": 11,
+    "active": true
+  },
+  {
+    "id": 8,
+    "slug": "studio-duo-coffret",
+    "name": "The Studio Duo Gift Coffret",
+    "subtitle": "Two signature scented candles & brass wick trimmer",
+    "category": "gift",
+    "isBestseller": true,
+    "isCustomizable": true,
+    "priceInr": 3200,
+    "compareAtInr": 3600,
+    "description": "Our most requested celebratory gift box. Housed in a rigid cocoa-and-cream keepsake coffret tied with woven cotton ribbon, pairing Aarya (Vanilla & Sandalwood) and Prakash (Spiced Cedar & Cardamom) alongside a brushed brass wick trimmer and a custom printed stationery card.",
+    "scentOrFlavorProfile": "Complete home fragrance ritual",
+    "moodTags": ["Housewarming", "Wedding & Trousseau", "Executive Gifting"],
+    "variants": [
+      {
+        "label": "Classic Duo + Brass Trimmer",
+        "weight": "2 × 220g + Accessories",
+        "priceInr": 3200,
+        "stock": 15
+      },
+      {
+        "label": "Monogrammed Ribbon Edition",
+        "weight": "2 × 220g + Custom Card",
+        "priceInr": 3450,
+        "stock": 10
+      }
+    ],
+    "details": {
+      "kind": "gift",
+      "includedItems": [
+        "Aarya Vanilla & Sandalwood Scented Candle (220g)",
+        "Prakash Cedar & Cardamom Scented Candle (220g)",
+        "Brushed Brass Wick Trimmer",
+        "Cotton-ribbon rigid keepsake box & custom gift note"
+      ],
+      "boxDimensions": "28 cm × 18 cm × 11 cm",
+      "occasions": ["Housewarming", "Anniversaries", "Diwali & Festive Hosting", "Corporate Appreciation"],
+      "careGuide": "Both candles in this coffret are decorative home fragrance items (not edible)."
+    },
+    "images": [
+      "/src/assets/images/collection_gift_coffret_1795845614223.jpg",
+      "/src/assets/images/hero_shre_atelier_1795845613377.jpg"
+    ],
+    "stock": 25,
+    "active": true
+  },
+  {
+    "id": 9,
+    "slug": "tasting-ambience-pairing",
+    "name": "The Tasting & Ambience Pairing Box",
+    "subtitle": "One edible dessert candle + one scented room candle",
+    "category": "gift",
+    "isBestseller": false,
+    "isCustomizable": true,
+    "priceInr": 2850,
+    "compareAtInr": null,
+    "description": "Designed to introduce both sides of the SHRE’ studio in one unforgettable evening. Includes Noir Velours (our edible chocolate-vanilla dessert candle) and Nomad (our amber glass sandalwood-sage home candle), thoughtfully separated with clear ritual cards.",
+    "scentOrFlavorProfile": "Culinary indulgence paired with calm ambience",
+    "moodTags": ["Date Night", "Anniversary", "Thoughtful Surprise"],
+    "variants": [
+      {
+        "label": "Signature Pairing Box",
+        "weight": "160g Edible + 228g Scented",
+        "priceInr": 2850,
+        "stock": 9
+      }
+    ],
+    "details": {
+      "kind": "gift",
+      "includedItems": [
+        "Noir Velours Edible Chocolate & Vanilla Candle (160g)",
+        "Nomad Sandalwood & Sage Scented Candle (228g)",
+        "Brushed Brass Tasting Spoon & Printed Ritual Guide",
+        "Chilled insulated liner for safe pan-India edible delivery"
+      ],
+      "boxDimensions": "26 cm × 18 cm × 10 cm",
+      "occasions": ["Date Night", "Birthdays", "Anniversaries"],
+      "careGuide": "Clearly labeled compartments distinguish the edible dessert candle from the non-edible home fragrance candle."
+    },
+    "images": [
+      "/src/assets/images/collection_gift_coffret_1795845614223.jpg",
+      "/src/assets/images/collection_edible_candles_1795845613555.jpg"
+    ],
+    "stock": 9,
+    "active": true
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "brand": "SHRE' Scented Candles",
+  "tagline": "Your Mood. Your Taste. Your Candle.",
+  "domains": {
+    "shop": "shop.shrescents.com",
+    "main": "shrescents.com"
+  },
+  "market": "India",
+  "currency": "INR",
+  "currencySymbol": "₹",
+  "shipping": {
+    "freeShippingThresholdInr": 1999,
+    "flatShippingInr": 149
+  },
+  "contact": {
+    "email": "concierge@shrescents.com",
+    "phone": "+91 11 4108 2940",
+    "studioAddress": "Mehrauli Design District, New Delhi 110030, India"
+  }
+}

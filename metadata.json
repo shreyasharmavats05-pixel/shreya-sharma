@@ -1,0 +1,6 @@
+{
+  "name": "SHRE' Scented Candles",
+  "description": "Luxury Indian candle boutique offering artisanal edible dessert candles, hand-poured scented candles, bespoke gifting, and a personal AI candle consultant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
